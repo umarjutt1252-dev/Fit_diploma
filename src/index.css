@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Public Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-urdu: "Noto Nastaliq Urdu", "Public Sans", sans-serif;
+
+  --color-academic-navy: #1B3B6F;
+  --color-academic-navy-hover: #142D57;
+  --color-academic-azure: #0284C7;
+  --color-academic-canvas: #F7F9FC;
+  --color-academic-border: #E2E8F0;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #F7F9FC;
+    color: #0F172A;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .urdu-text {
+    font-family: var(--font-urdu);
+    line-height: 2.1;
+    direction: rtl;
+    text-align: right;
+  }
+}

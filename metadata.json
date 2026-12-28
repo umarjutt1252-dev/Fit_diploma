@@ -1,0 +1,6 @@
+{
+  "name": "DIT SmartPrep",
+  "description": "AI-assisted learning, chapter-wise MCQ generation, teacher review, timed testing, and exam preparation platform for two-year Diploma in Information Technology (DIT) students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
